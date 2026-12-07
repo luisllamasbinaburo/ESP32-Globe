@@ -10,5 +10,5 @@ constexpr uint32_t PALETTE_HOLD_MS = 600;
 constexpr float ROTATION_SECONDS = 24.0f;
 constexpr float AXIAL_TILT_DEG = 23.4f;
 constexpr float INITIAL_LONGITUDE_DEG = 15.0f;
-constexpr int STAR_COUNT = 58;
+constexpr int STAR_COUNT = 90; // Candidates; those near the globe are skipped.
 }

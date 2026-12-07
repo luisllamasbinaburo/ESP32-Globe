@@ -131,6 +131,7 @@ public:
 	void setColorDepth(int) {}
 	void setPsram(bool) {}
 	void* createSprite(int32_t w, int32_t h) { Resize(w, h); return px.data(); }
+	void* getBuffer() { return px.data(); }
 	void pushSprite(int32_t x, int32_t y)
 	{
 		for (int32_t j = 0; j < _h; j++)

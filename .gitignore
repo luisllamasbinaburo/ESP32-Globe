@@ -1,0 +1,15 @@
+tools/simulator/build*/
+tools/__pycache__/
+.build/
+.vs/
+.vscode/
+__vm/
+Debug/
+Release/
+*.bin
+*.elf
+*.o
+*.obj
+*.pdb
+*.vcxproj*
+*.sln
